@@ -1,16 +1,19 @@
 # owo Dark UI
 
 Themeable dark UI components for [owo-lib](https://github.com/wisp-forest/owo-lib) on
-Fabric, Minecraft 1.21.1. Frames, recessed wells, folder tabs, list wells, inventory
+Fabric and NeoForge for Minecraft 1.21.1. Frames, recessed wells, folder tabs, list wells, inventory
 grids, and an in-game playground for building and checking components at real GUI
 scales.
 
 | | |
 |---|---|
-| Mod id | `rhettl-owo-dark-ui` |
-| Maven | `io.github.rhettl:owo-dark-ui` |
+| Fabric mod id | `rhettl-owo-dark-ui` |
+| Fabric Maven | `io.github.rhettl:owo-dark-ui:0.1.0` |
+| NeoForge mod id | `rhettl_owo_dark_ui` |
+| NeoForge Maven | `io.github.rhettl:owo-dark-ui-neoforge:0.1.0` |
 | Package | `io.github.rhettl.owodarkui` |
-| Requires | Minecraft 1.21.1, Fabric API, owo-lib `>=0.12.15`, Java 21 |
+| Fabric requires | Minecraft 1.21.1, Fabric API, owo-lib `>=0.12.15`, Java 21 |
+| NeoForge requires | Minecraft 1.21.1, NeoForge 21.1.215, owo-lib-neoforge `0.12.15.6-beta.1+1.21`, Java 21 |
 
 Extracted from [BCA CobbleCrests](https://github.com/strikeknight57/bca-crests).
 
@@ -30,14 +33,14 @@ repositories {
 }
 ```
 
-**2. Add the dependencies.** `include` bundles the library inside your jar
+**2. Add the dependencies.** The examples below use Fabric. For NeoForge, use the NeoForge coordinates in the table above. `include` bundles the library inside your jar
 (jar-in-jar), so players do not install it separately. owo-lib is not bundled;
 players install it, or your mod bundles `owo-sentinel`.
 
 ```kotlin
 dependencies {
     modImplementation("io.wispforest:owo-lib:0.12.15+1.21")
-    include(modImplementation("io.github.rhettl:owo-dark-ui:0.1.0-SNAPSHOT")!!)
+    include(modImplementation("io.github.rhettl:owo-dark-ui:0.1.0")!!)
 }
 ```
 
@@ -55,7 +58,7 @@ repositories {
 
 dependencies {
     modImplementation "io.wispforest:owo-lib:0.12.15+1.21"
-    include(modImplementation("io.github.rhettl:owo-dark-ui:0.1.0-SNAPSHOT"))
+    include(modImplementation("io.github.rhettl:owo-dark-ui:0.1.0"))
 }
 ```
 </details>
