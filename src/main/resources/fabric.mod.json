@@ -15,7 +15,7 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"io.github.rhettl.owodarkui.OwoDarkUi"
+			"io.github.rhettl.owodarkui.OwoDarkUiFabric"
 		],
 		"client": [
 			"io.github.rhettl.owodarkui.OwoDarkUiClient"

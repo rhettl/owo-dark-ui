@@ -27,6 +27,9 @@ loom {
 	}
 }
 
+sourceSets.main { java.srcDir("src/fabric/java") }
+sourceSets["client"].java.srcDir("src/fabricClient/java")
+
 repositories {
 	mavenCentral()
 	maven("https://maven.wispforest.io/releases/")

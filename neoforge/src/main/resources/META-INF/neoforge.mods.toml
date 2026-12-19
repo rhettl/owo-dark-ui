@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="rhettl_owo_dark_ui"
+version="${version}"
+displayName="owo Dark UI"
+description="Themeable dark owo-lib UI components."
+
+[[dependencies.rhettl_owo_dark_ui]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.215,21.2)"
+side="BOTH"
+
+[[dependencies.rhettl_owo_dark_ui]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+side="BOTH"
+
+[[dependencies.rhettl_owo_dark_ui]]
+modId="owo"
+type="required"
+versionRange="[0.12.15.6-beta.1,)"
+side="BOTH"
