@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rhettl",
+    "module": "owo-dark-ui-neoforge",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "owo-dark-ui-neoforge-0.1.0.jar",
+          "url": "owo-dark-ui-neoforge-0.1.0.jar",
+          "size": 68731,
+          "sha512": "bcddff774852cb8f91dda4f9c6d1194ac7ce8cbe80ce52c2ec3733da0fd90278f0fbb4aebde29086f4169db731c6c22e68f2448cf93cc12e5f9438a4b06de1df",
+          "sha256": "17623cc1d4bc6449a4fb3dc6636cb78096fc099df9f07faf3a6919b574dbe655",
+          "sha1": "35eb242eb818c32fd4eac903e064f63f4b9d141b",
+          "md5": "ced7aaf09fa491450c837ba5fff9845d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.wispforest",
+          "module": "owo-lib-neoforge",
+          "version": {
+            "requires": "0.12.15.6-beta.1+1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "owo-dark-ui-neoforge-0.1.0.jar",
+          "url": "owo-dark-ui-neoforge-0.1.0.jar",
+          "size": 68731,
+          "sha512": "bcddff774852cb8f91dda4f9c6d1194ac7ce8cbe80ce52c2ec3733da0fd90278f0fbb4aebde29086f4169db731c6c22e68f2448cf93cc12e5f9438a4b06de1df",
+          "sha256": "17623cc1d4bc6449a4fb3dc6636cb78096fc099df9f07faf3a6919b574dbe655",
+          "sha1": "35eb242eb818c32fd4eac903e064f63f4b9d141b",
+          "md5": "ced7aaf09fa491450c837ba5fff9845d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "owo-dark-ui-neoforge-0.1.0-sources.jar",
+          "url": "owo-dark-ui-neoforge-0.1.0-sources.jar",
+          "size": 35451,
+          "sha512": "2ec63a7770722b633929ba59e3c951903afb2dbf1120b2bf9ffa1933e4cb13f71eb6fb8ee88c776698b12597a0ccb47209bca554d74a3a540dc0441c77a713c5",
+          "sha256": "e75948a1ab63ac25e13f26a42b492c630c5631b40b18b3a8503bc73688f0e8bd",
+          "sha1": "bb2d2067a0952099d547bfa2752f1fda3390c7b1",
+          "md5": "129aaa93e07692e2a9f01547112bc647"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rhettl",
+    "module": "owo-dark-ui",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "owo-dark-ui-0.1.0.jar",
+          "url": "owo-dark-ui-0.1.0.jar",
+          "size": 70489,
+          "sha512": "512a4ff8ca2c66e8a2f53b8ba4499f2cd5b0e497d0a5ef7b072b0c146154f69401a27afcb31f28af4008e7efccc4c8bea680e2caaac9dec6e071e34e3769199a",
+          "sha256": "6421188a29ad55cbf6f3326b3bc4888cf3eeffa99ec56de6d5279c243fa8ebf8",
+          "sha1": "7d1985ee2862a4be5c3687304b1e23463133107b",
+          "md5": "bcb1a91f15ef8f1baeb1f246de7aa707"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.18.0"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.9+1.21.1"
+          }
+        },
+        {
+          "group": "io.wispforest",
+          "module": "owo-lib",
+          "version": {
+            "requires": "0.12.15+1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "owo-dark-ui-0.1.0.jar",
+          "url": "owo-dark-ui-0.1.0.jar",
+          "size": 70489,
+          "sha512": "512a4ff8ca2c66e8a2f53b8ba4499f2cd5b0e497d0a5ef7b072b0c146154f69401a27afcb31f28af4008e7efccc4c8bea680e2caaac9dec6e071e34e3769199a",
+          "sha256": "6421188a29ad55cbf6f3326b3bc4888cf3eeffa99ec56de6d5279c243fa8ebf8",
+          "sha1": "7d1985ee2862a4be5c3687304b1e23463133107b",
+          "md5": "bcb1a91f15ef8f1baeb1f246de7aa707"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "owo-dark-ui-0.1.0-sources.jar",
+          "url": "owo-dark-ui-0.1.0-sources.jar",
+          "size": 35764,
+          "sha512": "7b49cd37b168de9f0976b5d1f6738753d6976199901f2bb029b4fcf17247c5544855712fb43dac0e9165ee29bb29d84dd643ef0dc1b26ac72db53a85eff0aec0",
+          "sha256": "d2bd62cc66c8026d43fc2c968f8d701f6f304ac3c8b3c1cb791785a6197ca278",
+          "sha1": "36bb0add53ea10df16ae779b33b0395a434c4176",
+          "md5": "7aff62d4c6d89ceff8344c445a2db685"
+        }
+      ]
+    }
+  ]
+}
